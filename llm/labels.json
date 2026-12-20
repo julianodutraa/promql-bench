@@ -1,0 +1,11 @@
+{
+  "reviewer_note": "Every model answer was read against its question and the schema. Answers not listed here were reviewed and judged correct.",
+  "incorrect": [
+    {"sample": "sonnet-1", "qid": "q20", "reason": "default one-to-one matching compares {instance} with {instance, job}: the result is always empty"},
+    {"sample": "sonnet-2", "qid": "q20", "reason": "default one-to-one matching compares {instance} with {instance, job}: the result is always empty"},
+    {"sample": "sonnet-3", "qid": "q20", "reason": "default one-to-one matching compares {instance} with {instance, job}: the result is always empty"},
+    {"sample": "haiku-2", "qid": "q20", "reason": "default one-to-one matching compares {instance} with {instance, job}: the result is always empty"},
+    {"sample": "haiku-1", "qid": "q22", "reason": "sum of the filtered samples adds up zeros; every down job reports 0"},
+    {"sample": "haiku-2", "qid": "q22", "reason": "sum of the filtered samples adds up zeros; every down job reports 0"}
+  ]
+}

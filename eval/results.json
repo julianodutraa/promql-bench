@@ -1,0 +1,324 @@
+{
+ "consensus": {
+  "all five": {
+   "consensus": 29,
+   "consensus_errors": [
+    "q20"
+   ],
+   "first_sample": 29,
+   "gated_consensus": 30,
+   "gated_consensus_errors": [],
+   "n": 30,
+   "oracle_pass_at_k": 30
+  },
+  "haiku x2": {
+   "consensus": 29,
+   "consensus_errors": [
+    "q22"
+   ],
+   "first_sample": 29,
+   "gated_consensus": 29,
+   "gated_consensus_errors": [
+    "q22"
+   ],
+   "n": 30,
+   "oracle_pass_at_k": 29
+  },
+  "sonnet x3": {
+   "consensus": 29,
+   "consensus_errors": [
+    "q20"
+   ],
+   "first_sample": 29,
+   "gated_consensus": 29,
+   "gated_consensus_errors": [
+    "q20"
+   ],
+   "n": 30,
+   "oracle_pass_at_k": 29
+  }
+ },
+ "empty_gate": {
+  "audit_correct_flagged": 0,
+  "audit_incorrect_flagged": 5,
+  "audit_incorrect_total": 37,
+  "gold_queries_flagged": [],
+  "model_correct_flagged": 0,
+  "model_incorrect_flagged": 4
+ },
+ "judges_on_audit": {
+  "canonical": {
+   "accuracy": 0.6406,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.8519,
+   "false_rejects": 23,
+   "n": 64,
+   "n_correct": 27,
+   "n_incorrect": 37
+  },
+  "exact": {
+   "accuracy": 0.5781,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 1.0,
+   "false_rejects": 27,
+   "n": 64,
+   "n_correct": 27,
+   "n_incorrect": 37
+  },
+  "exec-1": {
+   "accuracy": 0.8906,
+   "false_accept_rate": 0.1081,
+   "false_accepts": 4,
+   "false_reject_rate": 0.1111,
+   "false_rejects": 3,
+   "n": 64,
+   "n_correct": 27,
+   "n_incorrect": 37
+  },
+  "exec-8": {
+   "accuracy": 0.9219,
+   "false_accept_rate": 0.0541,
+   "false_accepts": 2,
+   "false_reject_rate": 0.1111,
+   "false_rejects": 3,
+   "n": 64,
+   "n_correct": 27,
+   "n_incorrect": 37
+  },
+  "exec-suite": {
+   "accuracy": 0.9375,
+   "false_accept_rate": 0.027,
+   "false_accepts": 1,
+   "false_reject_rate": 0.1111,
+   "false_rejects": 3,
+   "n": 64,
+   "n_correct": 27,
+   "n_incorrect": 37
+  },
+  "relaxed": {
+   "accuracy": 0.9688,
+   "false_accept_rate": 0.027,
+   "false_accepts": 1,
+   "false_reject_rate": 0.037,
+   "false_rejects": 1,
+   "n": 64,
+   "n_correct": 27,
+   "n_incorrect": 37
+  }
+ },
+ "judges_on_everything": {
+  "canonical": {
+   "accuracy": 0.8224,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.2222,
+   "false_rejects": 38,
+   "n": 214,
+   "n_correct": 171,
+   "n_incorrect": 43
+  },
+  "exact": {
+   "accuracy": 0.785,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.269,
+   "false_rejects": 46,
+   "n": 214,
+   "n_correct": 171,
+   "n_incorrect": 43
+  },
+  "exec-1": {
+   "accuracy": 0.9673,
+   "false_accept_rate": 0.093,
+   "false_accepts": 4,
+   "false_reject_rate": 0.0175,
+   "false_rejects": 3,
+   "n": 214,
+   "n_correct": 171,
+   "n_incorrect": 43
+  },
+  "exec-8": {
+   "accuracy": 0.9766,
+   "false_accept_rate": 0.0465,
+   "false_accepts": 2,
+   "false_reject_rate": 0.0175,
+   "false_rejects": 3,
+   "n": 214,
+   "n_correct": 171,
+   "n_incorrect": 43
+  },
+  "exec-suite": {
+   "accuracy": 0.9813,
+   "false_accept_rate": 0.0233,
+   "false_accepts": 1,
+   "false_reject_rate": 0.0175,
+   "false_rejects": 3,
+   "n": 214,
+   "n_correct": 171,
+   "n_incorrect": 43
+  },
+  "relaxed": {
+   "accuracy": 0.9907,
+   "false_accept_rate": 0.0233,
+   "false_accepts": 1,
+   "false_reject_rate": 0.0058,
+   "false_rejects": 1,
+   "n": 214,
+   "n_correct": 171,
+   "n_incorrect": 43
+  }
+ },
+ "judges_on_model_answers": {
+  "canonical": {
+   "accuracy": 0.9,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.1042,
+   "false_rejects": 15,
+   "n": 150,
+   "n_correct": 144,
+   "n_incorrect": 6
+  },
+  "exact": {
+   "accuracy": 0.8733,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.1319,
+   "false_rejects": 19,
+   "n": 150,
+   "n_correct": 144,
+   "n_incorrect": 6
+  },
+  "exec-1": {
+   "accuracy": 1.0,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.0,
+   "false_rejects": 0,
+   "n": 150,
+   "n_correct": 144,
+   "n_incorrect": 6
+  },
+  "exec-8": {
+   "accuracy": 1.0,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.0,
+   "false_rejects": 0,
+   "n": 150,
+   "n_correct": 144,
+   "n_incorrect": 6
+  },
+  "exec-suite": {
+   "accuracy": 1.0,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.0,
+   "false_rejects": 0,
+   "n": 150,
+   "n_correct": 144,
+   "n_incorrect": 6
+  },
+  "relaxed": {
+   "accuracy": 1.0,
+   "false_accept_rate": 0.0,
+   "false_accepts": 0,
+   "false_reject_rate": 0.0,
+   "false_rejects": 0,
+   "n": 150,
+   "n_correct": 144,
+   "n_incorrect": 6
+  }
+ },
+ "per_sample": {
+  "haiku-1": {
+   "canonical": 25,
+   "exact": 23,
+   "exec-1": 29,
+   "exec-8": 29,
+   "exec-suite": 29,
+   "human": 29,
+   "n": 30,
+   "relaxed": 29
+  },
+  "haiku-2": {
+   "canonical": 26,
+   "exact": 24,
+   "exec-1": 28,
+   "exec-8": 28,
+   "exec-suite": 28,
+   "human": 28,
+   "n": 30,
+   "relaxed": 28
+  },
+  "sonnet-1": {
+   "canonical": 28,
+   "exact": 28,
+   "exec-1": 29,
+   "exec-8": 29,
+   "exec-suite": 29,
+   "human": 29,
+   "n": 30,
+   "relaxed": 29
+  },
+  "sonnet-2": {
+   "canonical": 25,
+   "exact": 25,
+   "exec-1": 29,
+   "exec-8": 29,
+   "exec-suite": 29,
+   "human": 29,
+   "n": 30,
+   "relaxed": 29
+  },
+  "sonnet-3": {
+   "canonical": 25,
+   "exact": 25,
+   "exec-1": 29,
+   "exec-8": 29,
+   "exec-suite": 29,
+   "human": 29,
+   "n": 30,
+   "relaxed": 29
+  }
+ },
+ "worlds": {
+  "adversarial_seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111
+  ],
+  "benign_seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "eval_times_per_world": 6,
+  "probe": [
+   "probe-benign-1000",
+   "probe-benign-1001",
+   "probe-benign-1002",
+   "probe-benign-1003",
+   "probe-adversarial-1100",
+   "probe-adversarial-1101",
+   "probe-adversarial-1102",
+   "probe-adversarial-1103"
+  ]
+ }
+}
